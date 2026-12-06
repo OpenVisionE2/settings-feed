@@ -28,18 +28,33 @@ OE: enigma2-plugin-settings-predrag-19e-16e-13e-9e-7e-5w
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-13e-19e-9e-5w
-Version: 1.0+git251+2c7db0e_r0
+Package: enigma2-plugin-settings-gioppygio-9e-13e-16e-19e
+Version: 1.0+git252+f03311b_r0
 Section: base
 Architecture: all
-MD5Sum: 16a4d28d874dd03a350394e9861dcc57
-Size: 83050
-Filename: enigma2-plugin-settings-gioppygio-13e-19e-9e-5w_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 13e-19e-9e-5w
+MD5Sum: 6edca63bbcce4b7d054836f77d690520
+Size: 89322
+Filename: enigma2-plugin-settings-gioppygio-9e-13e-16e-19e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 9e-13e-16e-19e
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
 Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-13e-19e-9e-5w
+OE: enigma2-plugin-settings-gioppygio-9e-13e-16e-19e
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-hans-kabelnl
+Version: 1.0+git68+31685a4_r0
+Section: base
+Architecture: all
+MD5Sum: 59d3797c5060682f95b5fd5e82f17463
+Size: 1285096
+Filename: enigma2-plugin-settings-hans-kabelnl_1.0+git68+31685a4_r0_all.ipk
+Description: hans enigma2 settings kabelnl
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gitlab.openpli.org/openpli/hanssettings
+OE: enigma2-plugin-settings-hans-kabelnl
 License: Proprietary
 
 
@@ -58,21 +73,6 @@ OE: enigma2-plugin-settings-ciefp-19e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-vhannibal-dual
-Version: 1.0+git232+1b67932_r0
-Section: base
-Architecture: all
-MD5Sum: ff4cb4bf995b5804ddf58bb23342e337
-Size: 235162
-Filename: enigma2-plugin-settings-vhannibal-dual_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings dual
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-dual
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-morpheus883-0.8w-13e-19.2e
 Version: 1.1+git511+21d4b1d_r0
 Section: base
@@ -85,21 +85,6 @@ Maintainer: morpheus883 <morph883@hotmail.com>
 Priority: optional
 Source: https://github.com/morpheus883/enigma2-settings
 OE: enigma2-plugin-settings-morpheus883-0.8w-13e-19.2e
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating
-Version: 1.0+git67+40fab26_r0
-Section: base
-Architecture: all
-MD5Sum: 00844c75a7bd1469cebcdc87cff55280
-Size: 2888756
-Filename: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating_1.0+git67+40fab26_r0_all.ipk
-Description: hans enigma2 settings 9e-13e-19e-23e-28e-rotating
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gitlab.openpli.org/openpli/hanssettings
-OE: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating
 License: Proprietary
 
 
@@ -133,18 +118,18 @@ OE: enigma2-plugin-settings-morpheus883-13e-19.2e-23.5e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-vhannibal-hotbird
-Version: 1.0+git232+1b67932_r0
+Package: enigma2-plugin-settings-gioppygio-13e-19e
+Version: 1.0+git252+f03311b_r0
 Section: base
 Architecture: all
-MD5Sum: d5ab75ecd49da734960a819112fcd5a4
-Size: 207878
-Filename: enigma2-plugin-settings-vhannibal-hotbird_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings hotbird
+MD5Sum: 774371bef13d7681a69b35524363fa66
+Size: 60900
+Filename: enigma2-plugin-settings-gioppygio-13e-19e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 13e-19e
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-hotbird
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-13e-19e
 License: Proprietary
 
 
@@ -190,21 +175,6 @@ Maintainer: OpenPLi team <info@openpli.org>
 Priority: optional
 Source: https://github.com/OpenPLi/HenksatSettings
 OE: enigma2-plugin-settings-henksat-wavefrontier
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-gioppygio-13e-16e-19e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: 111dbbc53dab6bf68da17779f8737681
-Size: 76158
-Filename: enigma2-plugin-settings-gioppygio-13e-16e-19e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 13e-16e-19e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-13e-16e-19e
 License: Proprietary
 
 
@@ -268,21 +238,6 @@ OE: enigma2-plugin-settings-dona-28e-23.5e-19e-16e-13e-9e-1.9e-1w
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-13e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: 694a31ee37a8997f9b0f1645f63e4ff9
-Size: 36582
-Filename: enigma2-plugin-settings-gioppygio-13e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 13e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-13e
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-dona-19e-16e-13e
 Version: 1.0+git5+6ce1b78_r0
 Section: base
@@ -310,21 +265,6 @@ Maintainer: morpheus883 <morph883@hotmail.com>
 Priority: optional
 Source: https://github.com/morpheus883/enigma2-settings
 OE: enigma2-plugin-settings-morpheus883-13e-16e
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-vhannibal-13e-19e-23e-28e
-Version: 1.0+git232+1b67932_r0
-Section: base
-Architecture: all
-MD5Sum: 4051cf031aa6fd15f52dfd2fc72a94c1
-Size: 276876
-Filename: enigma2-plugin-settings-vhannibal-13e-19e-23e-28e_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings 13e-19e-23e-28e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-13e-19e-23e-28e
 License: Proprietary
 
 
@@ -359,12 +299,12 @@ License: Proprietary
 
 
 Package: enigma2-plugin-settings-hans-19e-23e
-Version: 1.0+git67+40fab26_r0
+Version: 1.0+git68+31685a4_r0
 Section: base
 Architecture: all
-MD5Sum: 19eb867b4ed236ed3334615e5e4012e5
-Size: 40802
-Filename: enigma2-plugin-settings-hans-19e-23e_1.0+git67+40fab26_r0_all.ipk
+MD5Sum: 7f4ae72e09df9fe9f9c0d4cd6902b864
+Size: 36312
+Filename: enigma2-plugin-settings-hans-19e-23e_1.0+git68+31685a4_r0_all.ipk
 Description: hans enigma2 settings 19e-23e
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
@@ -403,6 +343,21 @@ OE: enigma2-plugin-settings-predrag-13e
 License: Proprietary
 
 
+Package: enigma2-plugin-settings-gioppygio-5w-13e-19e
+Version: 1.0+git252+f03311b_r0
+Section: base
+Architecture: all
+MD5Sum: 726586857b428bd8569b9905bfda3643
+Size: 69220
+Filename: enigma2-plugin-settings-gioppygio-5w-13e-19e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 5w-13e-19e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-5w-13e-19e
+License: Proprietary
+
+
 Package: enigma2-plugin-settings-ciefp-23e-19e-16e-13e-1.9e-0.8w
 Version: 1.1+git369+7bf8b2b_r0
 Section: base
@@ -433,21 +388,6 @@ OE: enigma2-plugin-settings-henksat-19e-23e-28e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-motor-75e-45w
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: e22145b1290cd0c002657c3241ecee0b
-Size: 219112
-Filename: enigma2-plugin-settings-gioppygio-motor-75e-45w_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings motor-75e-45w
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-motor-75e-45w
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-dona-39e-28e-23.5e-19e-16e-13e-9e-7e-4.8e-1w-5w-27.5w
 Version: 1.0+git5+6ce1b78_r0
 Section: base
@@ -475,6 +415,36 @@ Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
 Source: https://github.com/OpenVisionE2/Dona-settings
 OE: enigma2-plugin-settings-dona-28e-23.5e-19e-16e-13e-9e-7e-4.8e-1.9e-1w
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-gioppygio-13e-16e-19e
+Version: 1.0+git252+f03311b_r0
+Section: base
+Architecture: all
+MD5Sum: b2ee67840174fa8ffc148c351f875835
+Size: 75608
+Filename: enigma2-plugin-settings-gioppygio-13e-16e-19e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 13e-16e-19e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-13e-16e-19e
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-hans-19e-23e-28e
+Version: 1.0+git68+31685a4_r0
+Section: base
+Architecture: all
+MD5Sum: 022c829e8db441e79444fc56af14a6d3
+Size: 1333692
+Filename: enigma2-plugin-settings-hans-19e-23e-28e_1.0+git68+31685a4_r0_all.ipk
+Description: hans enigma2 settings 19e-23e-28e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gitlab.openpli.org/openpli/hanssettings
+OE: enigma2-plugin-settings-hans-19e-23e-28e
 License: Proprietary
 
 
@@ -628,21 +598,6 @@ OE: enigma2-plugin-settings-dona-19e-13e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-9e-13e-16e-19e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: 702b141869b25bb8689e4aac8bfd276e
-Size: 89634
-Filename: enigma2-plugin-settings-gioppygio-9e-13e-16e-19e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 9e-13e-16e-19e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-9e-13e-16e-19e
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-dona-28e-19e-16e-13e
 Version: 1.0+git5+6ce1b78_r0
 Section: base
@@ -673,6 +628,21 @@ OE: enigma2-plugin-settings-morpheus883-13e-16e-19.2e
 License: Proprietary
 
 
+Package: enigma2-plugin-settings-vhannibal-trial
+Version: 1.0+git233+14afd13_r0
+Section: base
+Architecture: all
+MD5Sum: e5a9357b913730f93ed000224064fa65
+Size: 238036
+Filename: enigma2-plugin-settings-vhannibal-trial_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings trial
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-trial
+License: Proprietary
+
+
 Package: enigma2-plugin-settings-morpheus883-13e-23.5e
 Version: 1.1+git511+21d4b1d_r0
 Section: base
@@ -688,18 +658,33 @@ OE: enigma2-plugin-settings-morpheus883-13e-23.5e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e
-Version: 1.0+git67+40fab26_r0
+Package: enigma2-plugin-settings-vhannibal-7e-13e-19e-42e
+Version: 1.0+git233+14afd13_r0
 Section: base
 Architecture: all
-MD5Sum: 8ac090fec58ec45c753d452c4b518201
-Size: 1736302
-Filename: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e_1.0+git67+40fab26_r0_all.ipk
-Description: hans enigma2 settings 9e-13e-19e-23e-28e
+MD5Sum: 7b91b92a65fcb14f962e5b151131c5f5
+Size: 191534
+Filename: enigma2-plugin-settings-vhannibal-7e-13e-19e-42e_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings 7e-13e-19e-42e
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
-Source: https://gitlab.openpli.org/openpli/hanssettings
-OE: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-7e-13e-19e-42e
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-vhannibal-hotbird
+Version: 1.0+git233+14afd13_r0
+Section: base
+Architecture: all
+MD5Sum: 772e1f7ff171a46bf08168c59530712a
+Size: 207820
+Filename: enigma2-plugin-settings-vhannibal-hotbird_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings hotbird
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-hotbird
 License: Proprietary
 
 
@@ -718,6 +703,51 @@ OE: enigma2-plugin-settings-dona-28e-23.5e-19e-16e-13e-9e-4.8e-1w-4w-5w
 License: Proprietary
 
 
+Package: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating
+Version: 1.0+git68+31685a4_r0
+Section: base
+Architecture: all
+MD5Sum: 69250d357985cf44f907bb01128fd11e
+Size: 3142922
+Filename: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating_1.0+git68+31685a4_r0_all.ipk
+Description: hans enigma2 settings 9e-13e-19e-23e-28e-rotating
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gitlab.openpli.org/openpli/hanssettings
+OE: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e-rotating
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-gioppygio-9e-13e-19e
+Version: 1.0+git252+f03311b_r0
+Section: base
+Architecture: all
+MD5Sum: d2b4abf44ef197dd4b4f64a531b45fff
+Size: 74640
+Filename: enigma2-plugin-settings-gioppygio-9e-13e-19e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 9e-13e-19e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-9e-13e-19e
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-vhannibal-dual
+Version: 1.0+git233+14afd13_r0
+Section: base
+Architecture: all
+MD5Sum: 6a3d08bc0142110272abe35781403b12
+Size: 235090
+Filename: enigma2-plugin-settings-vhannibal-dual_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings dual
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-dual
+License: Proprietary
+
+
 Package: enigma2-plugin-settings-henksat-19e
 Version: 1.1+git+_r0
 Section: base
@@ -730,6 +760,21 @@ Maintainer: OpenPLi team <info@openpli.org>
 Priority: optional
 Source: https://github.com/OpenPLi/HenksatSettings
 OE: enigma2-plugin-settings-henksat-19e
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-gioppygio-e9-13e
+Version: 1.0+git252+f03311b_r0
+Section: base
+Architecture: all
+MD5Sum: 8b8b77db27b822ba6d766824a239769f
+Size: 50866
+Filename: enigma2-plugin-settings-gioppygio-e9-13e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings e9-13e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-e9-13e
 License: Proprietary
 
 
@@ -763,18 +808,18 @@ OE: enigma2-plugin-settings-ciefp-39e-28e-23e-19e-16e-13e-4.8e-1.9e-0.8w
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-vhannibal-7e-13e-19e-42e
-Version: 1.0+git232+1b67932_r0
+Package: enigma2-plugin-settings-gioppygio-13e-19e-9e-5w
+Version: 1.0+git252+f03311b_r0
 Section: base
 Architecture: all
-MD5Sum: 84d6f3bce4143e8fa496bf379ffb207a
-Size: 191552
-Filename: enigma2-plugin-settings-vhannibal-7e-13e-19e-42e_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings 7e-13e-19e-42e
+MD5Sum: 8d3562b3911613e2e7d1eb1bc2b7c523
+Size: 82792
+Filename: enigma2-plugin-settings-gioppygio-13e-19e-9e-5w_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 13e-19e-9e-5w
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-7e-13e-19e-42e
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-13e-19e-9e-5w
 License: Proprietary
 
 
@@ -823,33 +868,33 @@ OE: enigma2-plugin-settings-morpheus883-13e-19.2e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-13e-16e-19e-30w
-Version: 1.0+git251+2c7db0e_r0
+Package: enigma2-plugin-settings-vhannibal-motor
+Version: 1.0+git233+14afd13_r0
 Section: base
 Architecture: all
-MD5Sum: b44fcee9d88916df599947a3e748317c
-Size: 80584
-Filename: enigma2-plugin-settings-gioppygio-13e-16e-19e-30w_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 13e-16e-19e-30w
+MD5Sum: b9c77d2680a560fb65d01ed4e1230dcb
+Size: 371494
+Filename: enigma2-plugin-settings-vhannibal-motor_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings motor
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-13e-16e-19e-30w
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-motor
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-13e-19e-30w
-Version: 1.0+git251+2c7db0e_r0
+Package: enigma2-plugin-settings-gioppygio-13e
+Version: 1.0+git252+f03311b_r0
 Section: base
 Architecture: all
-MD5Sum: 15c685ed2951fd4e9426b562dc0bf7a8
-Size: 65770
-Filename: enigma2-plugin-settings-gioppygio-13e-19e-30w_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 13e-19e-30w
+MD5Sum: 3bea1e3f615ad6af626e104e6d2f08ed
+Size: 36922
+Filename: enigma2-plugin-settings-gioppygio-13e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 13e
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
 Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-13e-19e-30w
+OE: enigma2-plugin-settings-gioppygio-13e
 License: Proprietary
 
 
@@ -883,21 +928,6 @@ OE: enigma2-plugin-settings-dona-39e-28e-23.5e-19e-16e-13e-1.9e-1w
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-9e-13e-19e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: e44c612953ec8cb4122f47179b9bf076
-Size: 74936
-Filename: enigma2-plugin-settings-gioppygio-9e-13e-19e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 9e-13e-19e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-9e-13e-19e
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-matze-astra
 Version: 1.0+git27+894e5af_r0
 Section: base
@@ -928,51 +958,6 @@ OE: enigma2-plugin-settings-morpheus883-13e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-vhannibal-quad-nordic
-Version: 1.0+git232+1b67932_r0
-Section: base
-Architecture: all
-MD5Sum: 54180a7e707a8f506fbcefd624751229
-Size: 205080
-Filename: enigma2-plugin-settings-vhannibal-quad-nordic_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings quad-nordic
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-quad-nordic
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-gioppygio-5w-13e-19e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: 33fa7dd297388ffb26b7e3d984ba54fd
-Size: 69606
-Filename: enigma2-plugin-settings-gioppygio-5w-13e-19e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 5w-13e-19e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-5w-13e-19e
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-gioppygio-13e-19e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: 9677cf1ddf0bf7b8796e30acf251e778
-Size: 61330
-Filename: enigma2-plugin-settings-gioppygio-13e-19e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 13e-19e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-13e-19e
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-dona-19e-16e-13e-4.8e-1w
 Version: 1.0+git5+6ce1b78_r0
 Section: base
@@ -985,6 +970,21 @@ Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
 Source: https://github.com/OpenVisionE2/Dona-settings
 OE: enigma2-plugin-settings-dona-19e-16e-13e-4.8e-1w
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-vhannibal-quad-nordic
+Version: 1.0+git233+14afd13_r0
+Section: base
+Architecture: all
+MD5Sum: 8d4ba33975adfbb45829f4b8e76acc86
+Size: 205088
+Filename: enigma2-plugin-settings-vhannibal-quad-nordic_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings quad-nordic
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-quad-nordic
 License: Proprietary
 
 
@@ -1033,18 +1033,18 @@ OE: enigma2-plugin-settings-morpheus883-0.8w-13e-19.2e-28.2e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-hans-19e-23e-28e
-Version: 1.0+git67+40fab26_r0
+Package: enigma2-plugin-settings-gioppygio-5w-13e
+Version: 1.0+git252+f03311b_r0
 Section: base
 Architecture: all
-MD5Sum: ccf0ebef43bf6181b8b6771d79edaec4
-Size: 1237498
-Filename: enigma2-plugin-settings-hans-19e-23e-28e_1.0+git67+40fab26_r0_all.ipk
-Description: hans enigma2 settings 19e-23e-28e
+MD5Sum: 3a46b343f6c58d5a771edadac5a670dd
+Size: 45486
+Filename: enigma2-plugin-settings-gioppygio-5w-13e_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 5w-13e
 Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
-Source: https://gitlab.openpli.org/openpli/hanssettings
-OE: enigma2-plugin-settings-hans-19e-23e-28e
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-5w-13e
 License: Proprietary
 
 
@@ -1075,6 +1075,21 @@ Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
 Source: https://github.com/OpenVisionE2/Dona-settings
 OE: enigma2-plugin-settings-dona-23.5e-19e-16e-13e
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-gioppygio-13e-19e-30w
+Version: 1.0+git252+f03311b_r0
+Section: base
+Architecture: all
+MD5Sum: d91a1e5c4ac79a76d091808a3d4a9432
+Size: 65428
+Filename: enigma2-plugin-settings-gioppygio-13e-19e-30w_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 13e-19e-30w
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-13e-19e-30w
 License: Proprietary
 
 
@@ -1138,6 +1153,21 @@ OE: enigma2-plugin-settings-henksat-13e-19e-23e-28e
 License: Proprietary
 
 
+Package: enigma2-plugin-settings-vhannibal-13e-19e-23e-28e
+Version: 1.0+git233+14afd13_r0
+Section: base
+Architecture: all
+MD5Sum: aaba56737223891da157a6b674259905
+Size: 276878
+Filename: enigma2-plugin-settings-vhannibal-13e-19e-23e-28e_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings 13e-19e-23e-28e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-13e-19e-23e-28e
+License: Proprietary
+
+
 Package: enigma2-plugin-settings-morpheus883-4.8e-13e
 Version: 1.1+git511+21d4b1d_r0
 Section: base
@@ -1168,21 +1198,6 @@ OE: enigma2-plugin-settings-dona-motor-28e-30w
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-vhannibal-trial
-Version: 1.0+git232+1b67932_r0
-Section: base
-Architecture: all
-MD5Sum: 181d3e105a238469a79f787cefff6e05
-Size: 238040
-Filename: enigma2-plugin-settings-vhannibal-trial_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings trial
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-trial
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-ciefp-23e-19e-16e-13e-4.8e-1.9e-0.8w
 Version: 1.1+git369+7bf8b2b_r0
 Section: base
@@ -1195,6 +1210,36 @@ Maintainer: Pavel Cief <35612046+ciefp@users.noreply.github.com>
 Priority: optional
 Source: https://github.com/ciefp/ciefpsettings-enigma2
 OE: enigma2-plugin-settings-ciefp-23e-19e-16e-13e-4.8e-1.9e-0.8w
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e
+Version: 1.0+git68+31685a4_r0
+Section: base
+Architecture: all
+MD5Sum: 16fa828ce71abe66133c10a11a5fc870
+Size: 1833218
+Filename: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e_1.0+git68+31685a4_r0_all.ipk
+Description: hans enigma2 settings 9e-13e-19e-23e-28e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gitlab.openpli.org/openpli/hanssettings
+OE: enigma2-plugin-settings-hans-9e-13e-19e-23e-28e
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-vhannibal-9e-13e-16e-19e
+Version: 1.0+git233+14afd13_r0
+Section: base
+Architecture: all
+MD5Sum: 64960250d0182657dbb3d0db41e32acb
+Size: 245980
+Filename: enigma2-plugin-settings-vhannibal-9e-13e-16e-19e_1.0+git233+14afd13_r0_all.ipk
+Description: vhannibal enigma2 settings 9e-13e-16e-19e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://www.vhannibal.net
+OE: enigma2-plugin-settings-vhannibal-9e-13e-16e-19e
 License: Proprietary
 
 
@@ -1240,21 +1285,6 @@ Maintainer: Pavel Cief <35612046+ciefp@users.noreply.github.com>
 Priority: optional
 Source: https://github.com/ciefp/ciefpsettings-enigma2
 OE: enigma2-plugin-settings-ciefp-19e-16e-13e
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-gioppygio-5w-13e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: f1c560373238be1ce4fb79ece86f9fdf
-Size: 45228
-Filename: enigma2-plugin-settings-gioppygio-5w-13e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings 5w-13e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-5w-13e
 License: Proprietary
 
 
@@ -1318,21 +1348,6 @@ OE: enigma2-plugin-settings-henksat-13e-19e-23e-28e-42e-7e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-vhannibal-motor
-Version: 1.0+git232+1b67932_r0
-Section: base
-Architecture: all
-MD5Sum: 39405ef9e72fbbdb5bb1b5b8308a7364
-Size: 372986
-Filename: enigma2-plugin-settings-vhannibal-motor_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings motor
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-motor
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-predrag-19e-16e-13
 Version: 1.0+git5+4e59462_r0
 Section: base
@@ -1378,21 +1393,6 @@ OE: enigma2-plugin-settings-dona-motor-42e-30w
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-vhannibal-9e-13e-16e-19e
-Version: 1.0+git232+1b67932_r0
-Section: base
-Architecture: all
-MD5Sum: 7dcd095f5b2faac968aecff8e53f17ba
-Size: 246084
-Filename: enigma2-plugin-settings-vhannibal-9e-13e-16e-19e_1.0+git232+1b67932_r0_all.ipk
-Description: vhannibal enigma2 settings 9e-13e-16e-19e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://www.vhannibal.net
-OE: enigma2-plugin-settings-vhannibal-9e-13e-16e-19e
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-ciefp-19e-16e-13e-1.9e-0.8w
 Version: 1.1+git369+7bf8b2b_r0
 Section: base
@@ -1423,6 +1423,36 @@ OE: enigma2-plugin-settings-predrag-42e-19e-16e-13e-9e-7e-5w
 License: Proprietary
 
 
+Package: enigma2-plugin-settings-gioppygio-motor-75e-45w
+Version: 1.0+git252+f03311b_r0
+Section: base
+Architecture: all
+MD5Sum: 2ddeec928e98cfcfe3cb08fd5b6a9093
+Size: 218946
+Filename: enigma2-plugin-settings-gioppygio-motor-75e-45w_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings motor-75e-45w
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-motor-75e-45w
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-gioppygio-13e-16e-19e-30w
+Version: 1.0+git252+f03311b_r0
+Section: base
+Architecture: all
+MD5Sum: 4635e315bb1f030c6e41ca46a2c893fc
+Size: 80208
+Filename: enigma2-plugin-settings-gioppygio-13e-16e-19e-30w_1.0+git252+f03311b_r0_all.ipk
+Description: gioppygio enigma2 settings 13e-16e-19e-30w
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gioppygio.it
+OE: enigma2-plugin-settings-gioppygio-13e-16e-19e-30w
+License: Proprietary
+
+
 Package: enigma2-plugin-settings-ciefp-19e-16e
 Version: 1.1+git369+7bf8b2b_r0
 Section: base
@@ -1450,6 +1480,21 @@ Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
 Source: https://github.com/OpenVisionE2/Predrag-settings
 OE: enigma2-plugin-settings-predrag-28e-23.5e-19e-16e-13e-9e-7e-4.8e-0.8w-4w-5w
+License: Proprietary
+
+
+Package: enigma2-plugin-settings-hans-13e-19e-23e-28e
+Version: 1.0+git68+31685a4_r0
+Section: base
+Architecture: all
+MD5Sum: 20df1c33bcba750506ea047c3ef3b627
+Size: 1362614
+Filename: enigma2-plugin-settings-hans-13e-19e-23e-28e_1.0+git68+31685a4_r0_all.ipk
+Description: hans enigma2 settings 13e-19e-23e-28e
+Maintainer: Open Vision developers <forum.openvision.tech>
+Priority: optional
+Source: https://gitlab.openpli.org/openpli/hanssettings
+OE: enigma2-plugin-settings-hans-13e-19e-23e-28e
 License: Proprietary
 
 
@@ -1528,36 +1573,6 @@ OE: enigma2-plugin-settings-morpheus883-13e-16e-19.2e-23.5e
 License: Proprietary
 
 
-Package: enigma2-plugin-settings-gioppygio-e9-13e
-Version: 1.0+git251+2c7db0e_r0
-Section: base
-Architecture: all
-MD5Sum: dee5ebeb8094a276eca7054b2e893bf5
-Size: 50426
-Filename: enigma2-plugin-settings-gioppygio-e9-13e_1.0+git251+2c7db0e_r0_all.ipk
-Description: gioppygio enigma2 settings e9-13e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gioppygio.it
-OE: enigma2-plugin-settings-gioppygio-e9-13e
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-hans-13e-19e-23e-28e
-Version: 1.0+git67+40fab26_r0
-Section: base
-Architecture: all
-MD5Sum: 7840e64b956866a17a43c66ab447d27e
-Size: 1266058
-Filename: enigma2-plugin-settings-hans-13e-19e-23e-28e_1.0+git67+40fab26_r0_all.ipk
-Description: hans enigma2 settings 13e-19e-23e-28e
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gitlab.openpli.org/openpli/hanssettings
-OE: enigma2-plugin-settings-hans-13e-19e-23e-28e
-License: Proprietary
-
-
 Package: enigma2-plugin-settings-predrag-19e-13e-30w
 Version: 1.0+git5+4e59462_r0
 Section: base
@@ -1600,21 +1615,6 @@ Maintainer: Open Vision developers <forum.openvision.tech>
 Priority: optional
 Source: https://github.com/OpenVisionE2/Dona-settings
 OE: enigma2-plugin-settings-dona-19e-16e-13e-1.9e
-License: Proprietary
-
-
-Package: enigma2-plugin-settings-hans-kabelnl
-Version: 1.0+git67+40fab26_r0
-Section: base
-Architecture: all
-MD5Sum: d7294cc847d75355cd3abe00a5f9ef4b
-Size: 1188826
-Filename: enigma2-plugin-settings-hans-kabelnl_1.0+git67+40fab26_r0_all.ipk
-Description: hans enigma2 settings kabelnl
-Maintainer: Open Vision developers <forum.openvision.tech>
-Priority: optional
-Source: https://gitlab.openpli.org/openpli/hanssettings
-OE: enigma2-plugin-settings-hans-kabelnl
 License: Proprietary
 
 
